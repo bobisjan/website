@@ -209,8 +209,8 @@ importers:
         specifier: 2.2.1
         version: 2.2.1
       '@html-eslint/eslint-plugin':
-        specifier: 0.68.0
-        version: 0.68.0(eslint@10.15.0(supports-color@8.1.1))
+        specifier: 0.69.0
+        version: 0.69.0(eslint@10.15.0(supports-color@8.1.1))
       '@percy/cli':
         specifier: 1.33.1
         version: 1.33.1(supports-color@8.1.1)(typescript@6.0.3)
@@ -245,11 +245,11 @@ importers:
         specifier: 10.1.8
         version: 10.1.8(eslint@10.15.0(supports-color@8.1.1))
       eslint-plugin-ember:
-        specifier: 13.11.4
-        version: 13.11.4(@babel/eslint-parser@8.1.2(@babel/core@8.1.3)(eslint@10.15.0(supports-color@8.1.1)))(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3)
+        specifier: 13.11.6
+        version: 13.11.6(@babel/eslint-parser@8.1.2(@babel/core@8.1.3)(eslint@10.15.0(supports-color@8.1.1)))(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3)
       eslint-plugin-n:
-        specifier: 18.5.0
-        version: 18.5.0(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3)
+        specifier: 18.6.0
+        version: 18.6.0(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3)
       eslint-plugin-qunit:
         specifier: 8.2.6
         version: 8.2.6(eslint@10.15.0(supports-color@8.1.1))
@@ -1125,27 +1125,27 @@ packages:
     engines: {node: '>=6'}
     hasBin: true
 
-  '@html-eslint/core@0.68.0':
-    resolution: {integrity: sha512-u3HioqcKIH6dVQp2uulmpcuUqgKLqiuOWyHAl7hV4hIUkuJ3ge7vEUwPoWvNRbfy3aWOMygttokdGxL5q9YFIg==}
+  '@html-eslint/core@0.69.0':
+    resolution: {integrity: sha512-iRKWw9NADbJ4nyZSPKQOlLrWail1cPHFRzTTfYKID9YCkIEwfSFdWOAS+dxL2pG7XcU+XBufvouYZQaJ+L5K8Q==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@html-eslint/eslint-plugin@0.68.0':
-    resolution: {integrity: sha512-fiR8UTYBr4+fGftEG1u+tT3AiuOSowvSZbsY4tLcMl9hOuFzquHw4BIaFFlV3xTeqF5Y0M69aPJoEhFJUkQyog==}
+  '@html-eslint/eslint-plugin@0.69.0':
+    resolution: {integrity: sha512-YJo4rF+lwzXXgPyf7Pq/H0qsW0VkOq52dUqhXyP3K+OHc/h84MzR2kZBF2SqbEXNLjGJGd0kv1upLHGA4OQiXQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: '>=8.0.0 || ^10.0.0-0'
 
-  '@html-eslint/parser@0.68.0':
-    resolution: {integrity: sha512-X22bU2qzEpzPI0bHtnfXzoUS8q/It/DNycJnIdsPzBDXcly+PItV5AJU4nm/+9FZCXSE3IZJvORRCTuvvpV8Bg==}
+  '@html-eslint/parser@0.69.0':
+    resolution: {integrity: sha512-ueODnrY9N0I5pglHOXY+X3nvwh9FAbkXS7XTrGNUpk+TQW5AIbcpj8DR8KnzM/0Of0/lBdYtxXB6lgyIsKqy1A==}
 
-  '@html-eslint/template-parser@0.68.0':
-    resolution: {integrity: sha512-zLgikGAF7izvrvUefy5EBEl6WpM0sTN9xzldwp7UgkkjR+zaFvqi9YsOWj+Y7Tu3XMXI0d7Gxv7PPPumVmJTuw==}
+  '@html-eslint/template-parser@0.69.0':
+    resolution: {integrity: sha512-vNxrx7B9lLom4K7vrCQzzbIaspdOa+M30NW8yRVnowKRvHMsLR9Qw3OZ6LhUynNQ8QdrhXT9e8AoXZstSHZv7A==}
 
-  '@html-eslint/template-syntax-parser@0.68.0':
-    resolution: {integrity: sha512-qbIF3MqmRckg6pXhwY/Ytxnb0eOoq5LPVt9wq8N4UBQHxL2z4cF407FHAiLNhpy8DO4AJUQbI6IZzhN8fHkvPA==}
+  '@html-eslint/template-syntax-parser@0.69.0':
+    resolution: {integrity: sha512-ZinGi4xjgM1evokVb7qVvaJGbpgspw7qSajSyFopl5CN61awDSYD2V0mlhJcqy4DTO+SZDdm47f9y1D5ru5EKg==}
 
-  '@html-eslint/types@0.68.0':
-    resolution: {integrity: sha512-FW+FjFHp/w1V4uZ0us7keR6mAA+WGh6OsHvJ+Kzy8aBeogyOapDPEMT+zkXSsiJ+V9maJ6umqG20BXcs2y6lsw==}
+  '@html-eslint/types@0.69.0':
+    resolution: {integrity: sha512-7UWvjxcvXLwFWNm/QL2ZgeQbDsAQmX7DHmfQ4sAf/rlKyRtEzdEhVYVmIPU94VInMmLUXiT60ewy0RY8R3bPxg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2865,8 +2865,8 @@ packages:
     peerDependencies:
       eslint: '>=7.0.0'
 
-  eslint-plugin-ember@13.11.4:
-    resolution: {integrity: sha512-3s7VWMh6OGztqdsnmoeJApAlYpypFb9c73y5KTaJ+7nV/Ot11sLvzTJm56TiJhE+OheixkwYkctByRoTt45PVQ==}
+  eslint-plugin-ember@13.11.6:
+    resolution: {integrity: sha512-xOby4hD9TueyD1/g5RGXM8AdndmBTx9kz8F0jNzME0kkO/rBq0qi9bjoywCMYQN00WsoAxAAuHfDNn2E7TpRfw==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -2881,8 +2881,8 @@ packages:
     peerDependencies:
       eslint: '>=8'
 
-  eslint-plugin-n@18.5.0:
-    resolution: {integrity: sha512-M7uF6MTN/An+AXqvyIbXq7npJIZOkd5eKo8iMMvWrcDVNyZVdA6TF2lw01aKQfCEidRfpnR78GhAjZorlXNHiw==}
+  eslint-plugin-n@18.6.0:
+    resolution: {integrity: sha512-/UcgYfzZhQ6E/b/j4B9gMt6PotgTrF9lT/qMYnPzXYax5UR127J60I1BoF1R1Oa0Kq7LGhY0JUEm93JucJIbWA==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
     peerDependencies:
       eslint: '>=8.57.1'
@@ -3302,8 +3302,8 @@ packages:
     resolution: {integrity: sha512-Y22oTqIU4uuPgEemfz7NDJz6OeKf12Lsu+QC+s3BVpda64lTiMYCyGwg5ki4vFxkMwQdeZDl2adZoqUgdFuTgQ==}
     engines: {node: '>=18'}
 
-  html-standard@0.0.13:
-    resolution: {integrity: sha512-6oNfW3c1t44O7jVXu0tp4E5MbHifWlXrHlZBPt6y7vFdgLOUUh8hyzoRhfUgozlBUK6oLLYhqP1uIqbZ8ggcBA==}
+  html-standard@0.0.14:
+    resolution: {integrity: sha512-n13hx2WxkTyMJMX63ZRgx8bNuPeplezhXo6vWITmgt1PguHbenOH7bj7T546nAh10gYvkyquCzXgQ7mxxoRIWQ==}
 
   html-tags@3.3.1:
     resolution: {integrity: sha512-ztqyC3kLto0e9WbNp0aeP+M3kTt+nbaIveGmUxAtZa+8iFgKLUOD4YKM5j+f3QD89bra7UeumolZHKuOXnTmeQ==}
@@ -7304,40 +7304,40 @@ snapshots:
       protobufjs: 7.6.6
       yargs: 17.7.3
 
-  '@html-eslint/core@0.68.0':
+  '@html-eslint/core@0.69.0':
     dependencies:
-      '@html-eslint/types': 0.68.0
-      html-standard: 0.0.13
+      '@html-eslint/types': 0.69.0
+      html-standard: 0.0.14
 
-  '@html-eslint/eslint-plugin@0.68.0(eslint@10.15.0(supports-color@8.1.1))':
+  '@html-eslint/eslint-plugin@0.69.0(eslint@10.15.0(supports-color@8.1.1))':
     dependencies:
       '@eslint/plugin-kit': 0.4.1
-      '@html-eslint/core': 0.68.0
-      '@html-eslint/parser': 0.68.0
-      '@html-eslint/template-parser': 0.68.0
-      '@html-eslint/template-syntax-parser': 0.68.0
-      '@html-eslint/types': 0.68.0
+      '@html-eslint/core': 0.69.0
+      '@html-eslint/parser': 0.69.0
+      '@html-eslint/template-parser': 0.69.0
+      '@html-eslint/template-syntax-parser': 0.69.0
+      '@html-eslint/types': 0.69.0
       '@rviscomi/capo.js': 2.3.1
       eslint: 10.15.0(supports-color@8.1.1)
-      html-standard: 0.0.13
+      html-standard: 0.0.14
 
-  '@html-eslint/parser@0.68.0':
+  '@html-eslint/parser@0.69.0':
     dependencies:
-      '@html-eslint/template-syntax-parser': 0.68.0
-      '@html-eslint/types': 0.68.0
+      '@html-eslint/template-syntax-parser': 0.69.0
+      '@html-eslint/types': 0.69.0
       css-tree: 3.2.1
       es-html-parser: 0.3.2
 
-  '@html-eslint/template-parser@0.68.0':
+  '@html-eslint/template-parser@0.69.0':
     dependencies:
-      '@html-eslint/types': 0.68.0
+      '@html-eslint/types': 0.69.0
       es-html-parser: 0.3.2
 
-  '@html-eslint/template-syntax-parser@0.68.0':
+  '@html-eslint/template-syntax-parser@0.69.0':
     dependencies:
-      '@html-eslint/types': 0.68.0
+      '@html-eslint/types': 0.69.0
 
-  '@html-eslint/types@0.68.0':
+  '@html-eslint/types@0.69.0':
     dependencies:
       '@types/css-tree': 2.3.11
       '@types/estree': 1.0.10
@@ -9279,7 +9279,7 @@ snapshots:
     dependencies:
       eslint: 10.15.0(supports-color@8.1.1)
 
-  eslint-plugin-ember@13.11.4(@babel/eslint-parser@8.1.2(@babel/core@8.1.3)(eslint@10.15.0(supports-color@8.1.1)))(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3):
+  eslint-plugin-ember@13.11.6(@babel/eslint-parser@8.1.2(@babel/core@8.1.3)(eslint@10.15.0(supports-color@8.1.1)))(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
@@ -9310,7 +9310,7 @@ snapshots:
       eslint: 10.15.0(supports-color@8.1.1)
       eslint-compat-utils: 0.5.1(eslint@10.15.0(supports-color@8.1.1))
 
-  eslint-plugin-n@18.5.0(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3):
+  eslint-plugin-n@18.6.0(eslint@10.15.0(supports-color@8.1.1))(typescript@6.0.3):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(supports-color@8.1.1))
       enhanced-resolve: 5.26.1
@@ -9865,7 +9865,7 @@ snapshots:
     dependencies:
       whatwg-encoding: 3.1.1
 
-  html-standard@0.0.13:
+  html-standard@0.0.14:
     dependencies:
       vscode-css-languageservice: 6.3.10
       vscode-languageserver-textdocument: 1.0.16
