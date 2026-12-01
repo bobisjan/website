@@ -192,7 +192,7 @@ importers:
         version: 4.0.0(@embroider/core@4.6.10(supports-color@8.1.1))
       '@embroider/vite':
         specifier: 1.8.2
-        version: 1.8.2(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(terser@5.51.2)(yaml@2.9.1))
+        version: 1.8.2(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(yaml@2.9.1))
       '@eslint/css':
         specifier: 2.0.1
         version: 2.0.1
@@ -288,7 +288,7 @@ importers:
         version: 3.21.5(@babel/core@8.1.4)(handlebars@4.7.10)(supports-color@8.1.1)(underscore@1.13.8)
       vite:
         specifier: 8.4.0
-        version: 8.4.0(@types/node@26.6.6)(terser@5.51.2)(yaml@2.9.1)
+        version: 8.4.0(@types/node@26.6.6)(yaml@2.9.1)
 
 packages:
 
@@ -5161,8 +5161,8 @@ packages:
     resolution: {integrity: sha512-uxc/zpqFg6x7C8vOE7lh6Lbda8eEL9zmVm/PLeTPBRhh1xCgdWaQ+J1CUieGpIfm2HdtsUpRv+HshiasBMcc6A==}
     engines: {node: '>=6'}
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -7182,7 +7182,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.2(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(terser@5.51.2)(yaml@2.9.1))':
+  '@embroider/vite@1.8.2(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(yaml@2.9.1))':
     dependencies:
       '@embroider/core': 4.6.10(supports-color@8.1.1)
       '@embroider/macros': 1.21.4(@babel/core@8.1.4)(supports-color@8.1.1)
@@ -7197,8 +7197,8 @@ snapshots:
       fs-extra: 10.1.0
       jsdom: 25.0.1(supports-color@8.1.1)
       send: 1.2.1(supports-color@8.1.1)
-      terser: 5.51.2
-      vite: 8.4.0(@types/node@26.6.6)(terser@5.51.2)(yaml@2.9.1)
+      terser: 5.51.4
+      vite: 8.4.0(@types/node@26.6.6)(yaml@2.9.1)
     optionalDependencies:
       '@babel/core': 8.1.4
     transitivePeerDependencies:
@@ -10865,7 +10865,7 @@ snapshots:
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.2(webpack@5.112.2(lightningcss@1.33.0)(postcss@8.5.32)(uglify-js@3.19.3))
-      terser: 5.51.2
+      terser: 5.51.4
       webpack: 5.112.2(lightningcss@1.33.0)(postcss@8.5.32)(uglify-js@3.19.3)
     optionalDependencies:
       lightningcss: 1.33.0
@@ -11850,7 +11850,7 @@ snapshots:
 
   tapable@2.3.3: {}
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -12122,7 +12122,7 @@ snapshots:
 
   verkit@0.5.0: {}
 
-  vite@8.4.0(@types/node@26.6.6)(terser@5.51.2)(yaml@2.9.1):
+  vite@8.4.0(@types/node@26.6.6)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -12133,7 +12133,6 @@ snapshots:
       '@types/node': 26.6.6
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
-      terser: 5.51.2
       yaml: 2.9.1
 
   vscode-css-languageservice@6.3.10:
