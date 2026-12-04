@@ -191,8 +191,8 @@ importers:
         specifier: 4.0.1
         version: 4.0.1(@embroider/core@4.6.10(supports-color@8.1.1))
       '@embroider/vite':
-        specifier: 1.8.2
-        version: 1.8.2(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(terser@5.51.4)(yaml@2.9.1))
+        specifier: 1.8.3
+        version: 1.8.3(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(terser@5.51.4)(yaml@2.9.1))
       '@eslint/css':
         specifier: 2.0.1
         version: 2.0.1
@@ -1024,8 +1024,8 @@ packages:
     resolution: {integrity: sha512-ZHTVF1Md6HiPPdpi5ESU5JlG2m4HRXIVebCka6BoMIfzyPlSjgYmpflv6Cmiq9UUyhe+/3LTMdx53vAV7O9g2Q==}
     engines: {node: 12.* || 14.* || >= 16}
 
-  '@embroider/vite@1.8.2':
-    resolution: {integrity: sha512-r4lNREgEx++WO+Yn708pQC/wO3ZkUHb23z8KFxGx2N5KTrJtLiisR9wVSY5cl30Sg7NuWX/VPhvopQm2A5STzg==}
+  '@embroider/vite@1.8.3':
+    resolution: {integrity: sha512-rjyCKOxZuWNVFwJIZJs+dnAuyDZlEngxyUh7+oU8yj3YUOcKFLkxcf46IFYmcvOOB4djXDZnUwEjYgvleyMNrw==}
     peerDependencies:
       '@babel/core': ^7.22.9 || ^8.0.0
       '@embroider/core': ^4.6.10
@@ -7182,7 +7182,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@embroider/vite@1.8.2(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(terser@5.51.4)(yaml@2.9.1))':
+  '@embroider/vite@1.8.3(@babel/core@8.1.4)(@embroider/core@4.6.10(supports-color@8.1.1))(supports-color@8.1.1)(vite@8.4.0(@types/node@26.6.6)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
       '@embroider/core': 4.6.10(supports-color@8.1.1)
       '@embroider/macros': 1.21.4(@babel/core@8.1.4)(supports-color@8.1.1)
