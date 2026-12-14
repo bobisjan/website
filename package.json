@@ -59,7 +59,7 @@
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "prettier": "3.10.2",
-    "prettier-plugin-ember-template-tag": "2.1.8",
+    "prettier-plugin-ember-template-tag": "2.1.9",
     "qunit": "3.0.0",
     "qunit-dom": "3.6.0",
     "simple-dom": "1.4.0",
