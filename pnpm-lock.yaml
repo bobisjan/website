@@ -236,8 +236,8 @@ importers:
         specifier: 9.2.2
         version: 9.2.2(@ember/test-helpers@5.8.1(@babel/core@8.1.7))(qunit@3.0.0)
       ember-source:
-        specifier: 7.4.2
-        version: 7.4.2(@glimmer/component@2.2.1)(supports-color@8.1.1)
+        specifier: 7.5.0
+        version: 7.5.0(@glimmer/component@2.2.1)(supports-color@8.1.1)
       eslint:
         specifier: 10.17.0
         version: 10.17.0(supports-color@8.1.1)
@@ -2761,8 +2761,8 @@ packages:
     resolution: {integrity: sha512-89oVHVJwmLDvGvAUWgS87KpBoRhy3aZ6U0Ql6HOmU4TrPkyaa8pM0W81wj9cIwjYprcQtN9EwzZMHnq46+oUyw==}
     engines: {node: 8.* || 10.* || >= 12}
 
-  ember-source@7.4.2:
-    resolution: {integrity: sha512-kYRAtXro5XDFzqKAXFHEYtzi2cBDzpqb4pD5asLfwhk19gXfxokEER+x6Lob0JACtmNYpP9vKR2f9yLi6dbc8g==}
+  ember-source@7.5.0:
+    resolution: {integrity: sha512-Fbyk2KhEk53tRnV/sIvwhdyOQv7PhZVjO6HUqB8sd2y9TrD4oI6OG5V1ZDCBYECnJWmIxAATVUah1XfTg2HeUg==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@glimmer/component': '>= 1.1.2'
@@ -4994,9 +4994,6 @@ packages:
 
   simple-dom@1.4.0:
     resolution: {integrity: sha512-TnBPkmOyjdaOqyBMb4ick+n8c0Xv9Iwg1PykFV7hz9Se3UCiacTbRb+25cPmvozFNJLBUNvUzX/KsPfXF14ivA==}
-
-  simple-html-tokenizer@0.5.11:
-    resolution: {integrity: sha512-C2WEK/Z3HoSFbYq8tI7ni3eOo/NneSPRoPpcM7WdLjFOArFuyXEjAoCdOC3DgMfRyziZQ1hCNR4mrNdWEvD0og==}
 
   simple-html-tokenizer@1.0.0:
     resolution: {integrity: sha512-ydo9dHOcttfRxVWBglPk7jcBucsuva2zN+5SmUO5eXgUBlxFCZ9CwYEpF30ESzfKsckimVQE+GIbfsgM3mgSdQ==}
@@ -9154,7 +9151,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ember-source@7.4.2(@glimmer/component@2.2.1)(supports-color@8.1.1):
+  ember-source@7.5.0(@glimmer/component@2.2.1)(supports-color@8.1.1):
     dependencies:
       '@babel/core': 7.29.7(supports-color@8.1.1)
       '@embroider/addon-shim': 1.11.0
@@ -9173,7 +9170,7 @@ snapshots:
       route-recognizer: 0.3.4
       semver: 7.8.6
       silent-error: 1.1.1(supports-color@8.1.1)
-      simple-html-tokenizer: 0.5.11
+      simple-html-tokenizer: 1.0.0
     transitivePeerDependencies:
       - supports-color
 
@@ -11658,8 +11655,6 @@ snapshots:
       '@simple-dom/parser': 1.4.0
       '@simple-dom/serializer': 1.4.0
       '@simple-dom/void-map': 1.4.0
-
-  simple-html-tokenizer@0.5.11: {}
 
   simple-html-tokenizer@1.0.0: {}
 
