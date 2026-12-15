@@ -47,7 +47,7 @@
     "babel-plugin-ember-template-compilation": "4.0.2",
     "decorator-transforms": "2.4.0",
     "ember-modifier": "4.3.0",
-    "ember-qunit": "9.2.2",
+    "ember-qunit": "9.3.0",
     "ember-source": "7.5.0",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
